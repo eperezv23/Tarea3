@@ -1,0 +1,13 @@
+digraph ABB {
+    node [shape=circle];
+    "null0" [shape=point];
+    "5" -> "null0";
+    "5" -> "25";
+    "null1" [shape=point];
+    "25" -> "null1";
+    "25" -> "35";
+    "null2" [shape=point];
+    "35" -> "null2";
+    "null3" [shape=point];
+    "35" -> "null3";
+}
